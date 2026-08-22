@@ -1,1 +1,0 @@
-# Raymbek_Zhannur
